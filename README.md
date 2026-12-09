@@ -1,4 +1,4 @@
-Coore64
+Coore64.exe
 This is a my new trojan/malware
 which can format and delete your data in disks C,D,E!!!
 this is a recomend run in virtual machine with a ready-made snapshot
